@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+  }
+  
+  .back-button {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+  }
+  
+  .back-button a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+  }
+  
+
+  /* Título */
+  .title {
+    margin-bottom: 40px;
+  }
+  
+  .title h1 {
+    font-size: 30px;
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+  }
+  
+  /* Perfis */
+  .profiles {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+  }
+  
+  .profile-card {
+    background: #f7f7f7;
+    border-radius: 0px;
+    padding: 20px;
+    text-align: center;
+    width: 300px;
+  }
+  
+  .profile-card img {
+    width: 100%;
+    max-width: 200px;
+    margin-bottom: 20px;
+  }
+
+  #criador_img{
+    max-width: 176px;
+    padding-top: 23px;
+  }
+
+  .profile-card h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #333;
+  }
+  
+  /* Botão Criar Perfil */
+  .btn {
+    padding: 10px 20px;
+    font-size: 14px;
+    color: white;
+    background-color: #8b5cf6;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    width: 260px;
+  }
+  
+  .btn:hover {
+    background-color: #7c3aed;
+  }
+  
